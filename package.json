@@ -1,0 +1,20 @@
+{
+  "name": "report-gen",
+  "version": "1.0.0",
+  "description": "Generate beautiful HTML reports from markdown",
+  "main": "src/index.js",
+  "bin": {
+    "report-gen": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js"
+  },
+  "keywords": ["report", "markdown", "html", "generator"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^15.0.0",
+    "gray-matter": "^4.0.3",
+    "commander": "^12.1.0"
+  }
+}
